@@ -365,13 +365,13 @@ enum { KX_HICCUP, KX_BACK, KX_SLEEPY, KX_SQUEAKY, KX_GIANT, KX_FREEZE,        /*
 #define KX_BTNS 6u                              /* effect k is on button k % KX_BTNS */
 static const uint8_t KID_FX_BTN[KX_BTNS] = {B_FX, B_SCL, B_ENV, B_LFO, B_EDIT, B_GLO};
 static const uint8_t KID_FX_PF[KX_COUNT] = {PF_R16, PF_REV, PF_TAPE, PF_OUP, PF_ODN, PF_FRZ,
-                                            PF_R32, PF_N, PF_N, PF_OUP, PF_N, PF_N};
+                                            PF_R32, PF_N, PF_N, PF_N, PF_N, PF_N};
 static const int8_t KID_FX_K[KX_COUNT][6] = {   /* perf_k FILTER (- LPF, + HPF), CRUSH, THROW, DEPTH; perf_klp; perf_ring */
     {0}, {0}, {0}, {0}, {0}, {0},
     {0},                                        /* BUZZ: REPEAT 1/32, a buzzing stutter */
     {0, 0, 55, 0, 0, 0},                        /* CAVE: the friend thrown into the echo and the reverb */
     {-70, 0, 0, 0, 0, 0},                       /* UNDERWATER: muffled, ~530 Hz (the filter wobbles: kid_fx_poll) */
-    {0, 0, 0, 70, 0, 0},                        /* MAGIC: OCT UP fed back into itself: a shimmer that climbs */
+    {0},                                        /* MAGIC: picture only */
     {0, 35, 0, 0, 0, 60},                       /* ROBOT: times a 60 Hz sine, and a little crushed */
     {50, 22, 0, 0, 36, 0},                      /* RADIO: only the middle, ~400 Hz .. ~3.5 kHz, and a little grit */
 };
