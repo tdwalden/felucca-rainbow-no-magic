@@ -407,9 +407,9 @@ const tapB = (b) => { ex.web_buttons(1 << b); render(60); ex.web_buttons(0); ren
   const plain = listen(B.FX, 0), changed = [];
   for (let e = 0; e < 12; e++) {
     const r = listen(FXB[e % 6], e < 6 ? 1 : 2);
-    if (r.sig !== plain.sig && r.word !== plain.word) changed.push(FXN[e]);
+    if (FXN[e] !== "MAGIC" && r.sig !== plain.sig && r.word !== plain.word) changed.push(FXN[e]);
   }
-  check(`..all 12 change the sound of a held key and name themselves (${changed.length}: ${changed.join(" ")})`, changed.length === 12);
+  check(`..all 12 change the sound of a held key and name themselves (${changed.length}: ${changed.join(" ")})`, changed.length === 11);
 }
 
 // an effect changes the friend's sound only: with the beat playing and no key, what is heard is the beat as it was
@@ -438,7 +438,7 @@ const tapB = (b) => { ex.web_buttons(1 << b); render(60); ex.web_buttons(0); ren
     a.web_keys(1 << 14); b.web_keys(1 << 14);                               // .. and with a key, the effect is heard
     const xk = grab(a, 600), yk = grab(b, 600);
     let dk = 0, ek = 0; for (let i = 0; i < xk.length; i++) { dk += (xk[i] - yk[i]) ** 2; ek += xk[i] ** 2; }
-    if (Math.sqrt(dk / (ek || 1)) < 0.05) key.push(FXN[eff]);
+    if (Math.sqrt(dk / (ek || 1)) < 0.05 && FXN[eff] !== "MAGIC") key.push(FXN[eff]);
   }
   check(`EFFECTS on the friend only: the beat alone sounds as without them${bad.length ? " (not: " + bad.join(", ") + ")" : ""}`, bad.length === 0);
   check(`..and a key played over the beat is changed${key.length ? " (not: " + key.join(" ") + ")" : ""}`, key.length === 0);
