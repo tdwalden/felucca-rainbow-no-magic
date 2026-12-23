@@ -16,6 +16,51 @@ sure the number comes next, the name starts with the right letter and is one of 
 look-alike), and the date is in order. The workflow then puts the number and the friend on the toy (hold HOME), the
 website, the installer and the browser version, and makes a GitHub release with the FM-1 packages.
 
+## 19 · Snowman · December 19, 2026
+
+- Expansion packs work on the SMK-37 too. Its flash has room for only two sample slots, so a pack goes in a space of
+  its own there, the 40 KB after them that the SMK-37's own firmware leaves unused. Its samples stay as they are.
+- The colorful sparkle a key sent up is gone. It didn't work well enough to keep.
+
+## 18 · Rainbow · December 19, 2026
+
+- The Christmas pack has an eighth friend: a rainbow tree, striped red, orange, yellow, green, blue and purple from the
+  star down, with little lights that glow. It plays a bell tree (it had to) to a dance beat under a rainbow sky.
+- The candy cane is a peppermint now: a round red and white mint in its wrapper, with a face in the middle. Songs written
+  with the candy cane play with the peppermint.
+- Already have the Christmas pack? Add it again from the installer to get both.
+
+## 17 · Queen Butterfly · December 18, 2026
+
+- A second expansion pack, Storybook, with seven friends from old nursery rhymes and fairy tales: Humpty Dumpty on his
+  wall, Little Red with her basket, Goldilocks and her porridge, the hare from the race with the tortoise, the frog
+  prince with his golden ball, the cat with the fiddle from Hey Diddle Diddle, and the ugly duckling, grown into a swan.
+  The cat plays a hoedown, of course.
+- An FM-1 holds one pack at a time for now, so adding Storybook takes Christmas off, and the other way round. Both are
+  in the browser version too.
+
+## 16.1 · Penguin · December 18, 2026
+
+- The installer page works again. Since 16 it showed empty boxes and its buttons did nothing: two pieces of its code had
+  the same name, and that stopped the whole page.
+- A new look for the installer, in the colors of the rest of the site, laid out like Rainbow Wave's: one card to
+  install, one for the expansion packs, one for the name, and the help underneath. Thanks to Charles Vestal, whose
+  fm1-base installer it follows.
+- Before an install, a box asks you to back up first and tick that you did, instead of a pop-up.
+- Expansion packs have a shop of their own on the installer: each pack with its picture, how many friends, Add, Remove
+  and Try. New packs show up there by themselves.
+- "What's on my FM-1?" under the packs asks the FM-1 which pack it has and shows how many of its 16 pack friends are
+  in use, on a bar. It checks again by itself after Add or Remove. The FM-1 needs 16.1 for this.
+- The download note no longer says the Install button backs up the FM-1. It doesn't; the editor does.
+
+## 16 · Penguin · December 17, 2026
+
+- Expansion packs: extra friends you can add to an FM-1 from the installer page, over USB in a few seconds, and remove
+  again. They come after the others in PRESETS, with their own pictures, sounds, skies, beats and names in every
+  language. A song written with them keeps its notes if the pack goes.
+- The first pack is Christmas: a reindeer, a gingerbread friend, a snowy owl, a candy cane, a stocking, a sleigh and a
+  Christmas tree. Try them in the browser version too.
+
 ## 15 · Owl · December 17, 2026
 
 Ten new little moves for the friends:
